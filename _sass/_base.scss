@@ -518,6 +518,47 @@ footer.sticky-bottom {
           border: 1px solid var(--global-theme-color);
         }
       }
+      // Venue logo + key-figure teaser (left column), styled after mlins.org/publications
+      .pub-media {
+        margin-bottom: 0.75rem;
+        abbr {
+          display: inline-block;
+          background-color: var(--global-theme-color);
+          padding-left: 1rem;
+          padding-right: 1rem;
+          margin: 0 5px 6px 5px;
+          a {
+            color: white;
+            &:hover {
+              text-decoration: none;
+            }
+          }
+        }
+        .venue-logo {
+          display: block;
+          max-height: 60px;
+          max-width: min(200px, calc(100% - 10px));
+          width: auto;
+          height: auto;
+          margin: 0 5px 6px 5px;
+          object-fit: contain;
+          object-position: left center;
+        }
+        // Wide wordmarks read oversized next to the circular Nature marks
+        .venue-logo[src*="cvpr"], .venue-logo[src*="neuro_oncology"], .venue-logo[src*="aaai"] {
+          max-height: 36px;
+        }
+        .teaser {
+          display: block;
+          border-radius: 8px;
+          box-shadow: 3px 3px 6px #888;
+          height: 120px;
+          width: min(260px, calc(100% - 10px));
+          margin: 5px;
+          object-fit: contain;
+          background-color: #fff;
+        }
+      }
       .title {
         font-weight: bolder;
       }
