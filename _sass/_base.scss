@@ -545,8 +545,9 @@ footer.sticky-bottom {
           object-position: left center;
         }
         // Wide wordmarks read oversized next to the circular Nature marks
+        // !important: the <img> also carries an inline max-height:60px fallback (for stale cached CSS)
         .venue-logo[src*="cvpr"], .venue-logo[src*="neuro_oncology"], .venue-logo[src*="aaai"] {
-          max-height: 36px;
+          max-height: 36px !important;
         }
         .teaser {
           display: block;
