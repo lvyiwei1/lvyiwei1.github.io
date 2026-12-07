@@ -6,7 +6,12 @@
         {%- assign venue = nil -%}
         {%- if entry.abbr -%}{%- assign venue = site.data.venues[entry.abbr] -%}{%- endif -%}
         {%- if venue and venue.logo -%}
-          <a href="{{ venue.url }}" target="_blank" rel="noopener noreferrer"><img class="venue-logo" src="{{ venue.logo | prepend: '/assets/img/venues/' | relative_url }}" style="max-height:60px;max-width:200px;" alt="{{ entry.abbr }}" title="{{ entry.abbr }}" loading="lazy"></a>
+          <div class="venue-row{% if venue.label %} has-label{% endif %}">
+            <a href="{{ venue.url }}" target="_blank" rel="noopener noreferrer"><img class="venue-logo" src="{{ venue.logo | prepend: '/assets/img/venues/' | relative_url }}" style="max-height:60px;max-width:200px;" alt="{{ entry.abbr }}" title="{{ entry.abbr }}" loading="lazy"></a>
+            {%- if venue.label %}
+            <span class="venue-label" style="{% if venue.color %}color:{{ venue.color }};{% endif %}">{{ venue.label }}</span>
+            {%- endif %}
+          </div>
         {%- elsif entry.abbr -%}
           {%- if venue -%}
             {%- assign venue_style = nil -%}

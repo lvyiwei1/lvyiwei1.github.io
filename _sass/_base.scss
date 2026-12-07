@@ -545,9 +545,37 @@ footer.sticky-bottom {
           object-position: left center;
         }
         // Wide wordmarks read oversized next to the circular Nature marks
+        // Logo + optional text label (e.g. ACL mark + "NAACL", CVPR wordmark + "Workshop")
+        .venue-row {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          column-gap: 2px;
+          margin-bottom: 6px;
+          .venue-logo {
+            margin-bottom: 0;
+          }
+        }
+        .venue-label {
+          font-weight: 700;
+          font-size: 1.05rem;
+          line-height: 1.1;
+          letter-spacing: 0.02em;
+          white-space: nowrap;
+        }
         // !important: the <img> also carries an inline max-height:60px fallback (for stale cached CSS)
         .venue-logo[src*="cvpr"], .venue-logo[src*="neuro_oncology"], .venue-logo[src*="aaai"] {
           max-height: 36px !important;
+        }
+        .venue-logo[src*="acl"] {
+          max-height: 30px !important;
+        }
+        .venue-logo[src*="neurips"] {
+          max-height: 46px !important;
+        }
+        // Wide CVPR wordmark shrinks so "Workshop" fits on the same line
+        .venue-row.has-label .venue-logo[src*="cvpr"] {
+          max-height: 28px !important;
         }
         .teaser {
           display: block;

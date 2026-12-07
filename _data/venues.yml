@@ -16,6 +16,7 @@
 "CVPRW":
   url: https://cvpr.thecvf.com/
   logo: cvpr.png
+  label: "Workshop"
   color: "#4a76b0"
 
 "TMLR":
@@ -41,26 +42,31 @@
 "NeurIPSW":
   url: https://neurips.cc/
   logo: neurips_logo.png
+  label: "Workshop"
   color: "#a569bd"
 
 "NAACL":
   url: https://naacl.org/
   logo: acl.png
+  label: "NAACL"
   color: "#00369f"
 
 "EMNLP":
   url: https://www.aclweb.org/
   logo: acl.png
+  label: "EMNLP"
   color: "#b03a2e"
 
 "ACL":
   url: https://www.aclweb.org/
   logo: acl.png
+  label: "ACL Findings"
   color: "#d4312d"
 
 "ACL-W":
   url: https://www.aclweb.org/
   logo: acl.png
+  label: "ACL Workshop"
   color: "#e06666"
 
 "AIES":
